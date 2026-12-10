@@ -15,15 +15,15 @@ To create a 3D model from given orthographic projection.
 2.	Select the plane for sketching. 
 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+<img width="371" height="747" alt="Screenshot 2026-11-27 171330" src="https://github.com/user-attachments/assets/93faf6b5-a498-4858-a217-fd5bd1a9c9e5" />
 
 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+<img width="371" height="747" alt="Screenshot 2026-11-27 171330" src="https://github.com/user-attachments/assets/611ed236-cffa-42b8-be94-a9fe9e88a8d2" />
 
 5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+
 
 6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
