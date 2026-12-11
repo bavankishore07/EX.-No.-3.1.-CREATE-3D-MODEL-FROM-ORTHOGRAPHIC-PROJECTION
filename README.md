@@ -12,10 +12,9 @@ To create a 3D model from given orthographic projection.
 
 ## PROCEDURE:
 
-1. Create a new design file and choose the Create Sketch command.
-2. Select the appropriate plane on which the sketch will be drawn.
-3. Once the sketch is complete, choose Finish Sketch to finalize it.
-4. Draw the required shape using sketch tools such as Line, Circle, Arc, Rectangle and Polygon
+1. Open new file and then select sketch icon.
+2. Select the plane for sketching.
+3. Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
 <img width="371" height="747" alt="Screenshot 2026-11-27 171330" src="https://github.com/user-attachments/assets/93faf6b5-a498-4858-a217-fd5bd1a9c9e5" />
 
